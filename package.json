@@ -1,0 +1,10 @@
+{
+  "name": "labcode",
+  "version": "1.0.0",
+  "description": "A tiny calculator library used to practice Git and GitHub workflows.",
+  "main": "calc.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
